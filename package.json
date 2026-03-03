@@ -1,0 +1,8 @@
+{
+  "name": "circuits-zk",
+  "version": "1.0.0",
+  "description": "ZKP integration for Sakshya",
+  "dependencies": {
+    "snarkjs": "^0.7.3"
+  }
+}

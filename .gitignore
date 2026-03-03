@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+npm-debug.log
+.env
+.env.*
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Circom & SnarkJS Output Artifacts
+*.r1cs
+*.ptau
+*.zkey
+*.wtns
+*.sym
+*.wasm
+*.vkey.json
+*.json
+!package.json
+!package-lock.json
+
+# If you output to specific directories
+build/
+keys/
+proofs/
+*_js/
+*_cpp/
